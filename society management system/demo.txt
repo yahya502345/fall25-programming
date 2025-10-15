@@ -1,0 +1,9 @@
+public class Demo{
+public static void main(String args[]){
+plot p1=new plot("123",Plot.Plottype.RES_5_Marla,40000,true);
+System.out.println(p1);
+
+
+
+
+}

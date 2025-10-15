@@ -1,0 +1,21 @@
+public class Plot{
+String Id;
+public enum Plottype{
+RES_5_Marla,
+RES_10_Marla,
+RES_1_Kanal,
+COMM_Shop,
+COMM_Office,
+Parking;
+}
+int price;
+boolean available;
+Plottype type;
+plot(String Id,int price,Plottype type,boolean available){
+this.Id=Id;
+this.price=price;
+this.type=type;
+this.available=available;
+}
+public String toString(){
+return String.format("%s %s %s %b",Id,price,type,available);
